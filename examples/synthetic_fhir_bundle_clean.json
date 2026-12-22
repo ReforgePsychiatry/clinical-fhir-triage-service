@@ -1,0 +1,29 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "status": "current",
+        "description": "Fictional 44M follow-up. Reports nightmares reduced on prazosin 4 mg at bedtime and sertraline 100 mg daily. Denies SI."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "status": "active",
+        "medicationCodeableConcept": { "text": "sertraline" },
+        "dosage": [{ "doseAndRate": [{ "doseQuantity": { "value": 100, "unit": "mg" } }] }]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "status": "active",
+        "medicationCodeableConcept": { "text": "prazosin" },
+        "dosage": [{ "doseAndRate": [{ "doseQuantity": { "value": 4, "unit": "mg" } }] }]
+      }
+    }
+  ]
+}
