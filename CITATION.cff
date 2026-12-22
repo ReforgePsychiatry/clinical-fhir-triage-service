@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "clinical-fhir-triage-service: Deterministic Clinical-AI Safety Gates for FHIR R4"
+version: "0.1.0"
+date-released: "2026-12-22"
+license: "MIT"
+repository-code: "https://github.com/ReforgePsychiatry/clinical-fhir-triage-service"
+authors:
+  - family-names: "Dionne"
+    given-names: "Michael R."
+    affiliation: "Reforge Psychiatry LLC"
